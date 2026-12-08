@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-07T22:00:58Z",
+ "generatedAt": "2026-12-08T12:48:12Z",
  "sources": [
   {
    "id": "slate-run",
-   "lastChecked": "2026-12-07T22:00:58Z",
+   "lastChecked": "2026-12-08T12:48:12Z",
    "shop": "Slate Run Tackle",
    "status": "ok",
    "town": "Slate Run, PA",
@@ -11,7 +11,7 @@
   },
   {
    "id": "sky-blue",
-   "lastChecked": "2026-12-07T22:00:58Z",
+   "lastChecked": "2026-12-08T12:48:12Z",
    "shop": "Sky Blue Outfitters",
    "status": "ok",
    "town": "Pennsylvania",
@@ -19,7 +19,7 @@
   },
   {
    "id": "mike-heck",
-   "lastChecked": "2026-12-07T22:00:58Z",
+   "lastChecked": "2026-12-08T12:48:12Z",
    "shop": "Mike Heck's Trout Guides",
    "status": "ok",
    "town": "Chambersburg, PA",
@@ -27,7 +27,7 @@
   },
   {
    "id": "homewaters",
-   "lastChecked": "2026-12-07T22:00:58Z",
+   "lastChecked": "2026-12-08T12:48:12Z",
    "shop": "HomeWaters Club",
    "status": "ok",
    "town": "Spruce Creek, PA",
@@ -35,7 +35,7 @@
   },
   {
    "id": "feathered-hook",
-   "lastChecked": "2026-12-07T22:00:58Z",
+   "lastChecked": "2026-12-08T12:48:12Z",
    "shop": "The Feathered Hook",
    "status": "ok",
    "town": "Coburn, PA",
@@ -43,7 +43,7 @@
   },
   {
    "id": "delaware-river-club",
-   "lastChecked": "2026-12-07T22:00:58Z",
+   "lastChecked": "2026-12-08T12:48:12Z",
    "shop": "The Delaware River Club",
    "status": "ok",
    "town": "Starlight, PA",
@@ -51,7 +51,7 @@
   },
   {
    "id": "west-branch-angler",
-   "lastChecked": "2026-12-07T22:00:58Z",
+   "lastChecked": "2026-12-08T12:48:12Z",
    "shop": "West Branch Angler",
    "status": "ok",
    "town": "Hancock, NY",
@@ -59,7 +59,7 @@
   },
   {
    "id": "beaverkill-angler",
-   "lastChecked": "2026-12-07T22:00:58Z",
+   "lastChecked": "2026-12-08T12:48:12Z",
    "shop": "Beaverkill Angler",
    "status": "ok",
    "town": "Roscoe, NY",
@@ -67,15 +67,15 @@
   },
   {
    "id": "trout-town",
-   "lastChecked": "2026-12-07T22:00:58Z",
+   "lastChecked": "2026-12-08T12:48:12Z",
    "shop": "Trout Town Flies",
-   "status": "error",
+   "status": "ok",
    "town": "Roscoe, NY",
    "url": "https://trouttownflies.com/reports/"
   },
   {
    "id": "beaverkill-books",
-   "lastChecked": "2026-12-07T22:00:58Z",
+   "lastChecked": "2026-12-08T12:48:12Z",
    "shop": "The Beaverkill (weekly report)",
    "status": "ok",
    "town": "Catskills, NY",
@@ -83,7 +83,7 @@
   },
   {
    "id": "yankee-angler",
-   "lastChecked": "2026-12-07T22:00:58Z",
+   "lastChecked": "2026-12-08T12:48:12Z",
    "shop": "Yankee Angler",
    "status": "ok",
    "town": "Pulaski, NY",
@@ -91,7 +91,7 @@
   },
   {
    "id": "douglaston",
-   "lastChecked": "2026-12-07T22:00:58Z",
+   "lastChecked": "2026-12-08T12:48:12Z",
    "shop": "Douglaston Salmon Run",
    "status": "ok",
    "town": "Pulaski, NY · private fee water",
@@ -99,7 +99,7 @@
   },
   {
    "id": "hungry-trout",
-   "lastChecked": "2026-12-07T22:00:58Z",
+   "lastChecked": "2026-12-08T12:48:12Z",
    "shop": "The Hungry Trout",
    "status": "ok",
    "town": "Wilmington, NY",
@@ -107,7 +107,7 @@
   },
   {
    "id": "backwater-angler",
-   "lastChecked": "2026-12-07T22:00:58Z",
+   "lastChecked": "2026-12-08T12:48:12Z",
    "shop": "Backwater Angler",
    "status": "ok",
    "town": "Monkton, MD",
@@ -115,7 +115,7 @@
   },
   {
    "id": "savage-river-outfitters",
-   "lastChecked": "2026-12-07T22:00:58Z",
+   "lastChecked": "2026-12-08T12:48:12Z",
    "shop": "Savage River Outfitters",
    "status": "ok",
    "town": "Garrett County, MD",
@@ -276,7 +276,7 @@
    "reports": [
     {
      "condition": "fair",
-     "date": "2026-12-07T16:00:00Z",
+     "date": "2026-12-08T16:00:00Z",
      "flies": [
       "CDC BWO emerger",
       "Snowshoe Baetis emerger"
@@ -286,7 +286,7 @@
       "BWO"
      ],
      "sourceID": "mike-heck",
-     "summary": "1.9 ft at Camp Hill. Upper water clear at 49-52 degrees, lower stained and cooler; midges and some olives bring rises on mild days.",
+     "summary": "Dropped to 1.6 ft at Camp Hill. Upper water clear, 49-52 degrees; lower stained, 47-50. Midges and olives draw rises on mild days.",
      "url": "https://www.fallingsprings.com/stream-conditions"
     }
    ],
@@ -309,18 +309,17 @@
    "reports": [
     {
      "condition": "good",
-     "date": "2026-12-07T16:00:00Z",
+     "date": "2026-12-08T16:00:00Z",
      "flies": [
       "Griffith's Gnat",
       "Brassie",
       "Midge pupa"
      ],
      "hatches": [
-      "Midges",
-      "BWO"
+      "Midges"
      ],
      "sourceID": "mike-heck",
-     "summary": "Slightly below normal, clear, 50 degrees. Trout feed on midges hatching all day; small olive dries as backup.",
+     "summary": "A bit under normal flow, clear, 50 degrees. Midges come off all day and trout feed on them.",
      "url": "https://www.fallingsprings.com/stream-conditions"
     }
    ],
@@ -356,7 +355,7 @@
    "reports": [
     {
      "condition": "fair",
-     "date": "2026-12-07T16:00:00Z",
+     "date": "2026-12-08T16:00:00Z",
      "flies": [
       "Baetis snowshoe emerger",
       "BWO CDC emerger",
@@ -367,7 +366,7 @@
       "BWO"
      ],
      "sourceID": "mike-heck",
-     "summary": "Clear and 52 degrees throughout; fly-only water runs very low, town water at normal. Rising trout take midges and the odd olive.",
+     "summary": "Clear at 52 degrees in both stretches; fly-only water very low, town flows normal. Rising trout eat midges and a few olives.",
      "url": "https://www.fallingsprings.com/stream-conditions"
     }
    ],
@@ -382,8 +381,8 @@
    "links": [],
    "reports": [
     {
-     "condition": "slow",
-     "date": "2026-12-07T16:00:00Z",
+     "condition": "fair",
+     "date": "2026-12-08T16:00:00Z",
      "flies": [
       "CDC BWO emerger"
      ],
@@ -392,7 +391,7 @@
       "BWO"
      ],
      "sourceID": "mike-heck",
-     "summary": "Low at 1.7 ft, stained, 44-52 degrees. Only scattered trout rising to midges and olives.",
+     "summary": "Good flow at 1.7 ft, stained, 44-52 degrees. Scattered trout rising to midges and olives.",
      "url": "https://www.fallingsprings.com/stream-conditions"
     }
    ],
@@ -408,14 +407,14 @@
    "reports": [
     {
      "condition": "fair",
-     "date": "2026-12-07T16:00:00Z",
+     "date": "2026-12-08T16:00:00Z",
      "flies": [],
      "hatches": [
       "Midges",
       "BWO"
      ],
      "sourceID": "mike-heck",
-     "summary": "Low and clear near 2.2 ft; the farmhouse section very dirty, the others stained to clear, all 42-50 degrees. Midges and olives about.",
+     "summary": "Low at 2.7 ft and stained, 42-50 degrees; farmhouse water very dirty, spring-fed third section clear. Midges and olives.",
      "url": "https://www.fallingsprings.com/stream-conditions"
     }
    ],
@@ -952,7 +951,8 @@
      "condition": "fair",
      "date": "2026-12-07T21:42:20Z",
      "flies": [],
-     "flowCfs": 520.0,
+     "flowCfs": 518.0,
+     "flowGauge": "04250200",
      "hatches": [],
      "sourceID": "douglaston",
      "summary": "Private fee water: release steady at 335 cfs, Pineville about 520, clear with some debris, 43 degrees. Steelhead; strong wind hampered anglers; few anglers out.",
