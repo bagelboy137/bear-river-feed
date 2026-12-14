@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-13T21:45:56Z",
+ "generatedAt": "2026-12-14T12:46:05Z",
  "sources": [
   {
    "id": "slate-run",
-   "lastChecked": "2026-12-13T21:45:56Z",
+   "lastChecked": "2026-12-14T12:46:05Z",
    "shop": "Slate Run Tackle",
    "status": "ok",
    "town": "Slate Run, PA",
@@ -11,7 +11,7 @@
   },
   {
    "id": "sky-blue",
-   "lastChecked": "2026-12-13T21:45:56Z",
+   "lastChecked": "2026-12-14T12:46:05Z",
    "shop": "Sky Blue Outfitters",
    "status": "ok",
    "town": "Pennsylvania",
@@ -19,7 +19,7 @@
   },
   {
    "id": "mike-heck",
-   "lastChecked": "2026-12-13T21:45:56Z",
+   "lastChecked": "2026-12-14T12:46:05Z",
    "shop": "Mike Heck's Trout Guides",
    "status": "ok",
    "town": "Chambersburg, PA",
@@ -27,7 +27,7 @@
   },
   {
    "id": "homewaters",
-   "lastChecked": "2026-12-13T21:45:56Z",
+   "lastChecked": "2026-12-14T12:46:05Z",
    "shop": "HomeWaters Club",
    "status": "ok",
    "town": "Spruce Creek, PA",
@@ -35,7 +35,7 @@
   },
   {
    "id": "feathered-hook",
-   "lastChecked": "2026-12-13T21:45:56Z",
+   "lastChecked": "2026-12-14T12:46:05Z",
    "shop": "The Feathered Hook",
    "status": "ok",
    "town": "Coburn, PA",
@@ -43,7 +43,7 @@
   },
   {
    "id": "delaware-river-club",
-   "lastChecked": "2026-12-13T21:45:56Z",
+   "lastChecked": "2026-12-14T12:46:05Z",
    "shop": "The Delaware River Club",
    "status": "ok",
    "town": "Starlight, PA",
@@ -51,7 +51,7 @@
   },
   {
    "id": "west-branch-angler",
-   "lastChecked": "2026-12-13T21:45:56Z",
+   "lastChecked": "2026-12-14T12:46:05Z",
    "shop": "West Branch Angler",
    "status": "ok",
    "town": "Hancock, NY",
@@ -59,7 +59,7 @@
   },
   {
    "id": "beaverkill-angler",
-   "lastChecked": "2026-12-13T21:45:56Z",
+   "lastChecked": "2026-12-14T12:46:05Z",
    "shop": "Beaverkill Angler",
    "status": "ok",
    "town": "Roscoe, NY",
@@ -67,7 +67,7 @@
   },
   {
    "id": "trout-town",
-   "lastChecked": "2026-12-13T21:45:56Z",
+   "lastChecked": "2026-12-14T12:46:05Z",
    "shop": "Trout Town Flies",
    "status": "ok",
    "town": "Roscoe, NY",
@@ -75,7 +75,7 @@
   },
   {
    "id": "beaverkill-books",
-   "lastChecked": "2026-12-13T21:45:56Z",
+   "lastChecked": "2026-12-14T12:46:05Z",
    "shop": "The Beaverkill (weekly report)",
    "status": "ok",
    "town": "Catskills, NY",
@@ -83,7 +83,7 @@
   },
   {
    "id": "yankee-angler",
-   "lastChecked": "2026-12-13T21:45:56Z",
+   "lastChecked": "2026-12-14T12:46:05Z",
    "shop": "Yankee Angler",
    "status": "ok",
    "town": "Pulaski, NY",
@@ -91,7 +91,7 @@
   },
   {
    "id": "douglaston",
-   "lastChecked": "2026-12-13T21:45:56Z",
+   "lastChecked": "2026-12-14T12:46:05Z",
    "shop": "Douglaston Salmon Run",
    "status": "ok",
    "town": "Pulaski, NY · private fee water",
@@ -99,7 +99,7 @@
   },
   {
    "id": "hungry-trout",
-   "lastChecked": "2026-12-13T21:45:56Z",
+   "lastChecked": "2026-12-14T12:46:05Z",
    "shop": "The Hungry Trout",
    "status": "ok",
    "town": "Wilmington, NY",
@@ -107,7 +107,7 @@
   },
   {
    "id": "backwater-angler",
-   "lastChecked": "2026-12-13T21:45:56Z",
+   "lastChecked": "2026-12-14T12:46:05Z",
    "shop": "Backwater Angler",
    "status": "ok",
    "town": "Monkton, MD",
@@ -115,7 +115,7 @@
   },
   {
    "id": "savage-river-outfitters",
-   "lastChecked": "2026-12-13T21:45:56Z",
+   "lastChecked": "2026-12-14T12:46:05Z",
    "shop": "Savage River Outfitters",
    "status": "ok",
    "town": "Garrett County, MD",
@@ -281,6 +281,8 @@
       "CDC BWO emerger",
       "Snowshoe Baetis emerger"
      ],
+     "flowCfs": 107.0,
+     "flowGauge": "01571500",
      "hatches": [
       "Midges",
       "BWO"
@@ -386,6 +388,8 @@
      "flies": [
       "CDC BWO emerger"
      ],
+     "flowCfs": 316.0,
+     "flowGauge": "01614500",
      "hatches": [
       "Midges",
       "BWO"
@@ -409,6 +413,8 @@
      "condition": "fair",
      "date": "2026-12-13T16:00:00Z",
      "flies": [],
+     "flowCfs": 35.5,
+     "flowGauge": "01619000",
      "hatches": [
       "Midges",
       "BWO"
@@ -880,14 +886,14 @@
    "reports": [
     {
      "condition": "fair",
-     "date": "2026-12-12T16:00:00Z",
+     "date": "2026-12-13T16:00:00Z",
      "flies": [],
-     "flowCfs": 655.0,
+     "flowCfs": 679.0,
      "flowGauge": "04250200",
      "hatches": [],
      "sourceID": "douglaston",
-     "summary": "On Douglaston's private stretch: 500 cfs release rising to 750 Sunday evening, Pineville 655, 41°F; steelhead and some browns, moderate success all day.",
-     "url": "https://douglastonsalmonrun.com/fishing-report/2026/12/12/116962/"
+     "summary": "On their private fee stretch: release 500 cfs rising to 750 overnight, Pineville 648, 37-39 °F, good clarity; steelhead and some browns, wind slowed afternoon.",
+     "url": "https://douglastonsalmonrun.com/fishing-report/2026/12/13/116988/"
     },
     {
      "condition": "good",
