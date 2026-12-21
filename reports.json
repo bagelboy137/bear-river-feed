@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-21T17:47:46Z",
+ "generatedAt": "2026-12-21T22:48:29Z",
  "sources": [
   {
    "id": "slate-run",
-   "lastChecked": "2026-12-21T17:47:46Z",
+   "lastChecked": "2026-12-21T22:48:29Z",
    "shop": "Slate Run Tackle",
    "status": "error",
    "town": "Slate Run, PA",
@@ -11,7 +11,7 @@
   },
   {
    "id": "sky-blue",
-   "lastChecked": "2026-12-21T17:47:46Z",
+   "lastChecked": "2026-12-21T22:48:29Z",
    "shop": "Sky Blue Outfitters",
    "status": "ok",
    "town": "Pennsylvania",
@@ -19,7 +19,7 @@
   },
   {
    "id": "mike-heck",
-   "lastChecked": "2026-12-21T17:47:46Z",
+   "lastChecked": "2026-12-21T22:48:29Z",
    "shop": "Mike Heck's Trout Guides",
    "status": "ok",
    "town": "Chambersburg, PA",
@@ -27,7 +27,7 @@
   },
   {
    "id": "homewaters",
-   "lastChecked": "2026-12-21T17:47:46Z",
+   "lastChecked": "2026-12-21T22:48:29Z",
    "shop": "HomeWaters Club",
    "status": "ok",
    "town": "Spruce Creek, PA",
@@ -35,7 +35,7 @@
   },
   {
    "id": "feathered-hook",
-   "lastChecked": "2026-12-21T17:47:46Z",
+   "lastChecked": "2026-12-21T22:48:29Z",
    "shop": "The Feathered Hook",
    "status": "ok",
    "town": "Coburn, PA",
@@ -43,7 +43,7 @@
   },
   {
    "id": "delaware-river-club",
-   "lastChecked": "2026-12-21T17:47:46Z",
+   "lastChecked": "2026-12-21T22:48:29Z",
    "shop": "The Delaware River Club",
    "status": "ok",
    "town": "Starlight, PA",
@@ -51,7 +51,7 @@
   },
   {
    "id": "west-branch-angler",
-   "lastChecked": "2026-12-21T17:47:46Z",
+   "lastChecked": "2026-12-21T22:48:29Z",
    "shop": "West Branch Angler",
    "status": "ok",
    "town": "Hancock, NY",
@@ -59,7 +59,7 @@
   },
   {
    "id": "beaverkill-angler",
-   "lastChecked": "2026-12-21T17:47:46Z",
+   "lastChecked": "2026-12-21T22:48:29Z",
    "shop": "Beaverkill Angler",
    "status": "ok",
    "town": "Roscoe, NY",
@@ -67,7 +67,7 @@
   },
   {
    "id": "trout-town",
-   "lastChecked": "2026-12-21T17:47:46Z",
+   "lastChecked": "2026-12-21T22:48:29Z",
    "shop": "Trout Town Flies",
    "status": "error",
    "town": "Roscoe, NY",
@@ -75,7 +75,7 @@
   },
   {
    "id": "beaverkill-books",
-   "lastChecked": "2026-12-21T17:47:46Z",
+   "lastChecked": "2026-12-21T22:48:29Z",
    "shop": "The Beaverkill (weekly report)",
    "status": "ok",
    "town": "Catskills, NY",
@@ -83,7 +83,7 @@
   },
   {
    "id": "yankee-angler",
-   "lastChecked": "2026-12-21T17:47:46Z",
+   "lastChecked": "2026-12-21T22:48:29Z",
    "shop": "Yankee Angler",
    "status": "ok",
    "town": "Pulaski, NY",
@@ -91,7 +91,7 @@
   },
   {
    "id": "douglaston",
-   "lastChecked": "2026-12-21T17:47:46Z",
+   "lastChecked": "2026-12-21T22:48:29Z",
    "shop": "Douglaston Salmon Run",
    "status": "ok",
    "town": "Pulaski, NY · private fee water",
@@ -99,7 +99,7 @@
   },
   {
    "id": "hungry-trout",
-   "lastChecked": "2026-12-21T17:47:46Z",
+   "lastChecked": "2026-12-21T22:48:29Z",
    "shop": "The Hungry Trout",
    "status": "ok",
    "town": "Wilmington, NY",
@@ -107,7 +107,7 @@
   },
   {
    "id": "backwater-angler",
-   "lastChecked": "2026-12-21T17:47:46Z",
+   "lastChecked": "2026-12-21T22:48:29Z",
    "shop": "Backwater Angler",
    "status": "ok",
    "town": "Monkton, MD",
@@ -115,9 +115,9 @@
   },
   {
    "id": "savage-river-outfitters",
-   "lastChecked": "2026-12-21T17:47:46Z",
+   "lastChecked": "2026-12-21T22:48:29Z",
    "shop": "Savage River Outfitters",
-   "status": "error",
+   "status": "ok",
    "town": "Garrett County, MD",
    "url": "https://www.savageriveroutfitters.com/fishing-report/"
   }
@@ -857,15 +857,15 @@
    ],
    "reports": [
     {
-     "condition": "fair",
-     "date": "2026-12-20T21:43:53Z",
+     "condition": "slow",
+     "date": "2026-12-21T16:00:00Z",
      "flies": [],
-     "flowCfs": 878.0,
-     "flowGauge": "04250200",
+     "flowCfs": 750.0,
      "hatches": [],
+     "shopWord": "Slow",
      "sourceID": "douglaston",
-     "summary": "Private fee stretch: release held at 750 cfs, Pineville near 880; water 37 degrees and clear. Steelhead only, slow to moderate success.",
-     "url": "https://douglastonsalmonrun.com/fishing-report/2026/12/20/117883/"
+     "summary": "On their private fee stretch: release steady near 750 cfs, Pineville about 888, water 37 °F and clear; steelhead only, light crowds, tough fishing.",
+     "url": "https://douglastonsalmonrun.com/fishing-report/2026/12/21/117929/"
     },
     {
      "condition": "good",
