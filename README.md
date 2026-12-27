@@ -1,8 +1,8 @@
 # Bear River report feed
 
 `reports.json` is the fishing-report feed for Bear River, a personal iPhone app for anglers and
-paddlers. For each of 41 streams in Pennsylvania, New York and Maryland it has what local fly shops
-said in their latest reports: a condition, a summary of 25 words or fewer written in our own words,
+paddlers. For each of 95 streams across the country it has what local fly shops and state
+fish and wildlife agencies said in their latest reports: a condition, a summary of 25 words or fewer written in our own words,
 the hatches and flies they mention, and a link to the shop's own report. Read the shop's page for
 the full report.
 

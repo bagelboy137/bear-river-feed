@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T12:45:28Z",
+ "generatedAt": "2026-12-27T17:26:08Z",
  "sources": [
   {
    "id": "slate-run",
@@ -120,6 +120,206 @@
    "status": "ok",
    "town": "Garrett County, MD",
    "url": "https://www.savageriveroutfitters.com/fishing-report/"
+  },
+  {
+   "id": "headhunters",
+   "lastChecked": "2026-12-27T17:26:08Z",
+   "shop": "Headhunters Fly Shop",
+   "status": "ok",
+   "town": "Craig, MT",
+   "url": "https://www.headhuntersflyshop.com/blog"
+  },
+  {
+   "id": "montana-angler",
+   "lastChecked": "2026-12-27T17:26:08Z",
+   "shop": "Montana Angler",
+   "status": "ok",
+   "town": "Bozeman, MT",
+   "url": "https://www.montanaangler.com/montana-fishing-reports"
+  },
+  {
+   "id": "snake-river-angler",
+   "lastChecked": "2026-12-27T17:26:08Z",
+   "shop": "Snake River Angler",
+   "status": "ok",
+   "town": "Jackson, WY",
+   "url": "https://snakeriverangler.com/category/fishing-reports/"
+  },
+  {
+   "id": "worldcast",
+   "lastChecked": "2026-12-27T17:26:08Z",
+   "shop": "WorldCast Anglers",
+   "status": "ok",
+   "town": "Jackson, WY and Victor, ID",
+   "url": "https://worldcastanglers.com/jackson-hole-fishing-report/"
+  },
+  {
+   "id": "silver-creek-outfitters",
+   "lastChecked": "2026-12-27T17:26:08Z",
+   "shop": "Silver Creek Outfitters",
+   "status": "ok",
+   "town": "Ketchum, ID",
+   "url": "https://silver-creek.com/"
+  },
+  {
+   "id": "picabo-angler",
+   "lastChecked": "2026-12-27T17:26:08Z",
+   "shop": "Picabo Angler",
+   "status": "ok",
+   "town": "Picabo, ID",
+   "url": "https://picaboangler.com/sun-valley-fly-fishing-report/"
+  },
+  {
+   "id": "taylor-creek",
+   "lastChecked": "2026-12-27T17:26:08Z",
+   "shop": "Taylor Creek Fly Shops",
+   "status": "ok",
+   "town": "Basalt, CO",
+   "url": "https://taylorcreek.com/pages/river-reports"
+  },
+  {
+   "id": "arkanglers",
+   "lastChecked": "2026-12-27T17:26:08Z",
+   "shop": "ArkAnglers",
+   "status": "ok",
+   "town": "Salida and Buena Vista, CO",
+   "url": "https://arkanglers.com/fishing-conditions/"
+  },
+  {
+   "id": "vail-valley-anglers",
+   "lastChecked": "2026-12-27T17:26:08Z",
+   "shop": "Vail Valley Anglers",
+   "status": "ok",
+   "town": "Edwards, CO",
+   "url": "https://vailvalleyanglers.com/pages/fishing-conditions"
+  },
+  {
+   "id": "trout-creek-flies",
+   "lastChecked": "2026-12-27T17:26:08Z",
+   "shop": "Trout Creek Flies",
+   "status": "ok",
+   "town": "Dutch John, UT",
+   "url": "https://troutcreekflies.com/fishing-report/"
+  },
+  {
+   "id": "fisheads",
+   "lastChecked": "2026-12-27T17:26:08Z",
+   "shop": "Fisheads San Juan River Lodge",
+   "status": "ok",
+   "town": "Navajo Dam, NM",
+   "url": "https://www.fisheadsofthesanjuan.com/san-juan-river-fishing-reports/"
+  },
+  {
+   "id": "the-fly-shop",
+   "lastChecked": "2026-12-27T17:26:08Z",
+   "shop": "The Fly Shop",
+   "status": "ok",
+   "town": "Redding, CA",
+   "url": "https://www.theflyshop.com/streamreport.html"
+  },
+  {
+   "id": "reno-fly-shop",
+   "lastChecked": "2026-12-27T17:26:08Z",
+   "shop": "Reno Fly Shop",
+   "status": "ok",
+   "town": "Reno, NV",
+   "url": "https://renoflyshop.com/blogs/blog/tagged/TYPE_Fly_Fishing_Reports"
+  },
+  {
+   "id": "fly-fishers-place",
+   "lastChecked": "2026-12-27T17:26:08Z",
+   "shop": "The Fly Fisher's Place",
+   "status": "ok",
+   "town": "Sisters, OR",
+   "url": "https://flyfishersplace.com/category/fishing-reports/"
+  },
+  {
+   "id": "caddis-fly",
+   "lastChecked": "2026-12-27T17:26:08Z",
+   "shop": "The Caddis Fly Angling Shop",
+   "status": "ok",
+   "town": "Eugene, OR",
+   "url": "https://oregonflyfishingblog.com/category/fishing-reports/"
+  },
+  {
+   "id": "odfw",
+   "lastChecked": "2026-12-27T17:26:08Z",
+   "shop": "Oregon Department of Fish & Wildlife",
+   "status": "ok",
+   "town": "Weekly recreation report",
+   "url": "https://myodfw.com/recreation-report"
+  },
+  {
+   "id": "agfc",
+   "lastChecked": "2026-12-27T17:26:08Z",
+   "shop": "Arkansas Game & Fish Commission",
+   "status": "ok",
+   "town": "Weekly fishing report",
+   "url": "https://www.agfc.com/news/"
+  },
+  {
+   "id": "odwc",
+   "lastChecked": "2026-12-27T17:26:08Z",
+   "shop": "Oklahoma Department of Wildlife Conservation",
+   "status": "ok",
+   "town": "Weekly fishing report",
+   "url": "https://www.wildlifedepartment.com/fishing/fishingreport"
+  },
+  {
+   "id": "reel-fly",
+   "lastChecked": "2026-12-27T17:26:08Z",
+   "shop": "Reel Fly Fishing Adventures",
+   "status": "ok",
+   "town": "New Braunfels, TX",
+   "url": "https://www.reelfly.com/fishing-report"
+  },
+  {
+   "id": "little-river-outfitters",
+   "lastChecked": "2026-12-27T17:26:08Z",
+   "shop": "Little River Outfitters",
+   "status": "ok",
+   "town": "Townsend, TN",
+   "url": "https://littleriveroutfitters.com/pages/fishing/report.htm"
+  },
+  {
+   "id": "georgia-wrd",
+   "lastChecked": "2026-12-27T17:26:08Z",
+   "shop": "Georgia Wildlife Resources Division",
+   "status": "ok",
+   "town": "Weekly fishing report",
+   "url": "https://georgiawildlife.blog/category/fishing/"
+  },
+  {
+   "id": "upcountry",
+   "lastChecked": "2026-12-27T17:26:08Z",
+   "shop": "UpCountry Sportfishing",
+   "status": "ok",
+   "town": "New Hartford, CT",
+   "url": "https://farmingtonriver.com/farmington-river-report/"
+  },
+  {
+   "id": "housatonic-river-outfitters",
+   "lastChecked": "2026-12-27T17:26:08Z",
+   "shop": "Housatonic River Outfitters",
+   "status": "ok",
+   "town": "Cornwall Bridge, CT",
+   "url": "https://www.dryflies.com/river-report"
+  },
+  {
+   "id": "fly-rod-shop",
+   "lastChecked": "2026-12-27T17:26:08Z",
+   "shop": "The Fly Rod Shop",
+   "status": "ok",
+   "town": "Stowe, VT",
+   "url": "https://www.flyrodshop.com/fishing-reports/"
+  },
+  {
+   "id": "gates-lodge",
+   "lastChecked": "2026-12-27T17:26:08Z",
+   "shop": "Gates Au Sable Lodge",
+   "status": "ok",
+   "town": "Grayling, MI",
+   "url": "https://gateslodge.com/"
   }
  ],
  "streams": [
@@ -677,22 +877,7 @@
      "url": "https://www.cnytroutfitter.com/blogs/angler-119s-delaware-river-fishing-report"
     }
    ],
-   "reports": [
-    {
-     "condition": "poor",
-     "date": "2026-11-27T16:00:00Z",
-     "flies": [
-      "Streamers",
-      "Nymphs"
-     ],
-     "flowCfs": 5240.0,
-     "flowGauge": "01427207",
-     "hatches": [],
-     "sourceID": "trout-town",
-     "summary": "Still rising at Lordville as upstream water arrives, and colored like the rest of the area. Streamers, or nymphs in soft spots.",
-     "url": "https://trouttownflies.com/reports/"
-    }
-   ],
+   "reports": [],
    "river": "Upper Delaware River",
    "state": "NY"
   },
@@ -967,6 +1152,1161 @@
    "reports": [],
    "river": "North Branch Potomac",
    "state": "MD"
+  },
+  {
+   "gaugeIDs": [
+    "06066500"
+   ],
+   "id": "missouri-river-mt",
+   "links": [
+    {
+     "shop": "Orvis report",
+     "url": "https://fishingreports.orvis.com/west/montana/missouri-river"
+    }
+   ],
+   "reports": [
+    {
+     "condition": "slow",
+     "date": "2026-12-24T16:00:00Z",
+     "flies": [
+      "Swung streamers",
+      "Nymphs"
+     ],
+     "flowCfs": 3480.0,
+     "flowGauge": "06066500",
+     "hatches": [],
+     "sourceID": "headhunters",
+     "summary": "Winter pace on the Missouri: swing or strip streamers deep and slow, nymph the slowest water, and expect very little on top.",
+     "url": "https://www.headhuntersflyshop.com/blog/l4wi1eq8und0twwcymrxj2ivy77b1v"
+    }
+   ],
+   "river": "Missouri River",
+   "state": "MT"
+  },
+  {
+   "gaugeIDs": [
+    "06040000"
+   ],
+   "id": "madison-river-mt",
+   "links": [
+    {
+     "shop": "Madison River Outfitters",
+     "url": "https://www.madisonriveroutfitters.com/pages/madison-river-fishing-reports"
+    },
+    {
+     "shop": "The Tackle Shop",
+     "url": "https://www.thetackleshop.com/fishing_category/madison-river-fishing-report/"
+    }
+   ],
+   "reports": [
+    {
+     "condition": "good",
+     "date": "2026-12-26T16:00:00Z",
+     "flies": [
+      "Stonefly nymphs",
+      "Worms",
+      "Sculpins",
+      "Eggs"
+     ],
+     "hatches": [
+      "Baetis"
+     ],
+     "sourceID": "montana-angler",
+     "summary": "Fishing well when the wind allows. Streamers and big nymphs up high, small olive dries on mild grey days. Browns are spawning, so avoid redds.",
+     "url": "https://www.montanaangler.com/montana-fishing-report/upper-madison-river-fishing-report"
+    }
+   ],
+   "river": "Madison River",
+   "state": "MT"
+  },
+  {
+   "gaugeIDs": [
+    "06192500"
+   ],
+   "id": "yellowstone-river-mt",
+   "links": [
+    {
+     "shop": "Yellowstone Angler",
+     "url": "https://www.yellowstoneangler.com/pages/yellowstone-river-fishing-report"
+    }
+   ],
+   "reports": [
+    {
+     "condition": "fair",
+     "date": "2026-12-26T16:00:00Z",
+     "flies": [
+      "Streamers",
+      "Stonefly nymphs",
+      "Eggs"
+     ],
+     "hatches": [
+      "Baetis"
+     ],
+     "sourceID": "montana-angler",
+     "summary": "Wind is the trouble, so look for sheltered water. Streamers fished low and slow can find big fish, and deep nymphs still work.",
+     "url": "https://www.montanaangler.com/montana-fishing-report/yellowstone-river-fishing-report"
+    }
+   ],
+   "river": "Yellowstone River",
+   "state": "MT"
+  },
+  {
+   "gaugeIDs": [
+    "12340000"
+   ],
+   "id": "blackfoot-river-mt",
+   "links": [
+    {
+     "shop": "Blackfoot River Outfitters",
+     "url": "https://www.blackfootriver.com/blogs/fishing-reports/the-blackfoot-river-fishing-report"
+    },
+    {
+     "shop": "The Missoulian Angler",
+     "url": "https://www.missoulianangler.com/pages/blackfoot-river-fishing-report"
+    },
+    {
+     "shop": "Grizzly Hackle",
+     "url": "https://grizzlyhackle.com/pages/blackfoot-river-fishing-report"
+    }
+   ],
+   "reports": [],
+   "river": "Blackfoot River",
+   "state": "MT"
+  },
+  {
+   "gaugeIDs": [
+    "12344000"
+   ],
+   "id": "bitterroot-river-mt",
+   "links": [
+    {
+     "shop": "Blackfoot River Outfitters",
+     "url": "https://www.blackfootriver.com/blogs/fishing-reports/bitterroot-river-fishing-report"
+    },
+    {
+     "shop": "The Missoulian Angler",
+     "url": "https://www.missoulianangler.com/pages/bitterroot-river-fishing-report"
+    },
+    {
+     "shop": "Grizzly Hackle",
+     "url": "https://grizzlyhackle.com/pages/bitterroot-river-fishing-report"
+    }
+   ],
+   "reports": [],
+   "river": "Bitterroot River",
+   "state": "MT"
+  },
+  {
+   "gaugeIDs": [
+    "13013650"
+   ],
+   "id": "snake-river-wy",
+   "links": [
+    {
+     "shop": "Orvis report",
+     "url": "https://fishingreports.orvis.com/west/wyoming/snake-river"
+    },
+    {
+     "shop": "JD High Country Outfitters",
+     "url": "https://www.jdhcoutfitters.com/blog/categories/fishing-report"
+    }
+   ],
+   "reports": [
+    {
+     "condition": "fair",
+     "date": "2026-12-02T16:00:00Z",
+     "flies": [],
+     "flowCfs": 907.0,
+     "flowGauge": "13013650",
+     "hatches": [],
+     "sourceID": "snake-river-angler",
+     "summary": "Early winter: trout are settling into ledge pools, eddies and slow seams, with some surface feeding in the riffles on warm afternoons.",
+     "url": "https://snakeriverangler.com/2026/12/02/snake-river-angler-fly-fishing-report-for-december-2-2026/"
+    }
+   ],
+   "river": "Snake River",
+   "state": "WY"
+  },
+  {
+   "gaugeIDs": [
+    "09188500"
+   ],
+   "id": "green-river-wy",
+   "links": [],
+   "reports": [
+    {
+     "condition": "slow",
+     "date": "2026-12-21T16:00:00Z",
+     "flies": [],
+     "hatches": [
+      "Midges"
+     ],
+     "sourceID": "worldcast",
+     "summary": "Winter water: icy, low and very clear. Midges are the hatch to plan around.",
+     "url": "https://worldcastanglers.com/jackson-hole-fishing-report/"
+    }
+   ],
+   "river": "Green River",
+   "state": "WY"
+  },
+  {
+   "gaugeIDs": [
+    "06036905"
+   ],
+   "id": "firehole-river-wy",
+   "links": [
+    {
+     "shop": "Yellowstone Angler",
+     "url": "https://www.yellowstoneangler.com/pages/yellowstone-national-park-fishing-report"
+    },
+    {
+     "shop": "Parks' Fly Shop",
+     "url": "https://parksflyshop.com/fishing-reports/"
+    }
+   ],
+   "reports": [],
+   "river": "Firehole River",
+   "state": "WY"
+  },
+  {
+   "gaugeIDs": [
+    "13042500"
+   ],
+   "id": "henrys-fork-id",
+   "links": [
+    {
+     "shop": "TroutHunter",
+     "url": "https://trouthunt.com/category/fishing-reports/"
+    }
+   ],
+   "reports": [],
+   "river": "Henrys Fork",
+   "state": "ID"
+  },
+  {
+   "gaugeIDs": [
+    "13032500"
+   ],
+   "id": "south-fork-snake-river-id",
+   "links": [],
+   "reports": [
+    {
+     "condition": "good",
+     "date": "2026-12-21T16:00:00Z",
+     "flies": [],
+     "flowCfs": 894.0,
+     "flowGauge": "13032500",
+     "hatches": [
+      "Midges"
+     ],
+     "sourceID": "worldcast",
+     "summary": "Flows near 1,000 cfs and the fishing has been good. Midges are the hatch, with a chance at small dry flies.",
+     "url": "https://worldcastanglers.com/jackson-hole-fishing-report/"
+    }
+   ],
+   "river": "South Fork Snake River",
+   "state": "ID"
+  },
+  {
+   "gaugeIDs": [
+    "13150430"
+   ],
+   "id": "silver-creek-id",
+   "links": [],
+   "reports": [
+    {
+     "condition": "slow",
+     "date": "2026-12-22T16:00:00Z",
+     "flies": [
+      "Nymphs under an indicator",
+      "Streamers"
+     ],
+     "flowCfs": 95.4,
+     "flowGauge": "13150430",
+     "hatches": [],
+     "sourceID": "silver-creek-outfitters",
+     "summary": "Sparse hatches. Deep nymphs or a slowly stripped streamer do best. The Preserve is closed; the creek below Kilpatrick Bridge stays open through March.",
+     "url": "https://silver-creek.com/sun-valley-area-fly-fishing-forecastdecember-23-january-6/"
+    }
+   ],
+   "river": "Silver Creek",
+   "state": "ID"
+  },
+  {
+   "gaugeIDs": [
+    "12414500"
+   ],
+   "id": "st-joe-river-id",
+   "links": [
+    {
+     "shop": "Northwest Outfitters",
+     "url": "https://nwoutfitters.com/river-reports/"
+    }
+   ],
+   "reports": [],
+   "river": "St. Joe River",
+   "state": "ID"
+  },
+  {
+   "gaugeIDs": [
+    "09080400"
+   ],
+   "id": "fryingpan-river-co",
+   "links": [],
+   "reports": [
+    {
+     "condition": "fair",
+     "date": "2026-12-20T16:00:00Z",
+     "flies": [
+      "Mysis shrimp",
+      "Midge emergers"
+     ],
+     "flowCfs": 39.3,
+     "flowGauge": "09080400",
+     "hatches": [
+      "Blue Winged Olives",
+      "Midges",
+      "Winter Stoneflies"
+     ],
+     "shopWord": "6 out of 10",
+     "sourceID": "taylor-creek",
+     "summary": "Upper river at 39 cfs and very clear. Midges lead with a few olives; mornings and late afternoons are the dry fly windows.",
+     "url": "https://taylorcreek.com/blogs/fryingpan-river-report/fryingpan-river-report-december-20-2026"
+    }
+   ],
+   "river": "Fryingpan River",
+   "state": "CO"
+  },
+  {
+   "gaugeIDs": [
+    "07091200"
+   ],
+   "id": "arkansas-river-co",
+   "links": [],
+   "reports": [
+    {
+     "condition": "slow",
+     "date": "2026-12-26T16:00:00Z",
+     "flies": [
+      "Midge larvae",
+      "Golden stonefly nymphs"
+     ],
+     "flowCfs": 200.0,
+     "hatches": [
+      "Midges"
+     ],
+     "sourceID": "arkanglers",
+     "summary": "Ice in the mornings, clearer afternoons, about 200 cfs at Hecla Junction. Nymph deep, slow, sunny water from late morning until four.",
+     "url": "https://arkanglers.com/fishing-conditions/"
+    }
+   ],
+   "river": "Arkansas River",
+   "state": "CO"
+  },
+  {
+   "gaugeIDs": [
+    "09058000"
+   ],
+   "id": "colorado-river-co",
+   "links": [
+    {
+     "shop": "Cutthroat Anglers",
+     "url": "https://fishcolorado.com/pages/fishing-reports"
+    },
+    {
+     "shop": "Orvis report",
+     "url": "https://fishingreports.orvis.com/west/colorado/colorado-river-middle-colorado"
+    }
+   ],
+   "reports": [
+    {
+     "condition": "poor",
+     "date": "2026-12-26T16:00:00Z",
+     "flies": [
+      "Rainbow Warrior",
+      "RS2",
+      "Streamers"
+     ],
+     "hatches": [],
+     "sourceID": "vail-valley-anglers",
+     "summary": "Ice has closed off most of the upper river. Go downstream to Dotsero or Glenwood and fish deep nymph rigs in slow water.",
+     "url": "https://vailvalleyanglers.com/pages/colorado-river-fly-fishing-report"
+    }
+   ],
+   "river": "Colorado River",
+   "state": "CO"
+  },
+  {
+   "gaugeIDs": [
+    "06701900"
+   ],
+   "id": "south-platte-river-co",
+   "links": [
+    {
+     "shop": "Golden Fly Shop",
+     "url": "https://www.goldenflyshop.com/pages/fishing-reports"
+    },
+    {
+     "shop": "Minturn Anglers",
+     "url": "https://minturnanglers.com/blog/fishing-reports/"
+    }
+   ],
+   "reports": [],
+   "river": "South Platte River",
+   "state": "CO"
+  },
+  {
+   "gaugeIDs": [
+    "09234500"
+   ],
+   "id": "green-river-ut",
+   "links": [
+    {
+     "shop": "Orvis report",
+     "url": "https://fishingreports.orvis.com/west/utah/green-river"
+    }
+   ],
+   "reports": [],
+   "river": "Green River",
+   "state": "UT"
+  },
+  {
+   "gaugeIDs": [
+    "10155500"
+   ],
+   "id": "provo-river-ut",
+   "links": [
+    {
+     "shop": "Orvis report",
+     "url": "https://fishingreports.orvis.com/west/utah/provo-river"
+    },
+    {
+     "shop": "Jans",
+     "url": "https://jans.com/pages/fly-fishing-current-conditions"
+    }
+   ],
+   "reports": [],
+   "river": "Provo River",
+   "state": "UT"
+  },
+  {
+   "gaugeIDs": [
+    "09380000"
+   ],
+   "id": "colorado-river-az",
+   "links": [
+    {
+     "shop": "Lees Ferry Anglers",
+     "url": "https://www.leesferry.com/river-report/"
+    },
+    {
+     "shop": "Orvis report",
+     "url": "https://fishingreports.orvis.com/southwest/arizona/colorado-river-az"
+    }
+   ],
+   "reports": [],
+   "river": "Colorado River",
+   "state": "AZ"
+  },
+  {
+   "gaugeIDs": [
+    "09355500"
+   ],
+   "id": "san-juan-river-nm",
+   "links": [
+    {
+     "shop": "New Mexico Game & Fish weekly report",
+     "url": "https://wildlife.dgf.nm.gov/fishing/weekly-report/"
+    },
+    {
+     "shop": "Orvis report",
+     "url": "https://fishingreports.orvis.com/southwest/new-mexico/san-juan-river"
+    }
+   ],
+   "reports": [],
+   "river": "San Juan River",
+   "state": "NM"
+  },
+  {
+   "gaugeIDs": [
+    "08276500"
+   ],
+   "id": "rio-grande-nm",
+   "links": [
+    {
+     "shop": "New Mexico Game & Fish weekly report",
+     "url": "https://wildlife.dgf.nm.gov/fishing/weekly-report/"
+    }
+   ],
+   "reports": [],
+   "river": "Rio Grande",
+   "state": "NM"
+  },
+  {
+   "gaugeIDs": [
+    "08378500"
+   ],
+   "id": "pecos-river-nm",
+   "links": [
+    {
+     "shop": "New Mexico Game & Fish weekly report",
+     "url": "https://wildlife.dgf.nm.gov/fishing/weekly-report/"
+    }
+   ],
+   "reports": [],
+   "river": "Pecos River",
+   "state": "NM"
+  },
+  {
+   "gaugeIDs": [
+    "11370500"
+   ],
+   "id": "lower-sacramento-river-ca",
+   "links": [],
+   "reports": [
+    {
+     "condition": "fairToGood",
+     "date": "2026-12-12T16:00:00Z",
+     "flies": [
+      "Rubberlegs",
+      "Small mayfly nymphs"
+     ],
+     "flowCfs": 3130.0,
+     "flowGauge": "11370500",
+     "hatches": [
+      "Blue Winged Olives",
+      "PMDs",
+      "Caddis"
+     ],
+     "shopWord": "Fair to Good",
+     "sourceID": "the-fly-shop",
+     "summary": "Low and clear near 3,170 cfs, good for wading. Olive and pale morning dun hatches, and rising fish on the flats late in the day.",
+     "url": "https://www.theflyshop.com/streamreport.html"
+    }
+   ],
+   "river": "Lower Sacramento River",
+   "state": "CA"
+  },
+  {
+   "gaugeIDs": [
+    "11525854"
+   ],
+   "id": "trinity-river-ca",
+   "links": [],
+   "reports": [
+    {
+     "condition": "fair",
+     "date": "2026-12-12T16:00:00Z",
+     "flies": [
+      "Golden Stone",
+      "Rubberlegs",
+      "Pheasant Tail",
+      "Frenchie"
+     ],
+     "flowCfs": 389.0,
+     "flowGauge": "11525854",
+     "hatches": [],
+     "shopWord": "Fair",
+     "sourceID": "the-fly-shop",
+     "summary": "Low and clear at about 300 cfs. Tough going with fish spread from Lewiston down; rain would bring fresh ones in.",
+     "url": "https://www.theflyshop.com/streamreport.html"
+    }
+   ],
+   "river": "Trinity River",
+   "state": "CA"
+  },
+  {
+   "gaugeIDs": [
+    "10338000"
+   ],
+   "id": "truckee-river-ca",
+   "links": [],
+   "reports": [],
+   "river": "Truckee River",
+   "state": "CA"
+  },
+  {
+   "gaugeIDs": [
+    "10348000"
+   ],
+   "id": "truckee-river-nv",
+   "links": [],
+   "reports": [
+    {
+     "condition": "fair",
+     "date": "2026-12-17T16:00:00Z",
+     "flies": [
+      "Attractor nymph",
+      "Small dark nymph",
+      "Jig streamers"
+     ],
+     "flowCfs": 299.0,
+     "flowGauge": "10348000",
+     "hatches": [],
+     "sourceID": "reno-fly-shop",
+     "summary": "Low, clear and cold at roughly 300 cfs. Trout sit deep and take work, but good days happen. Two nymphs or a jig streamer.",
+     "url": "https://renoflyshop.com/blogs/blog/fly-fishing-report-truckee-river-pyramid-lake-mid-december-2026"
+    }
+   ],
+   "river": "Truckee River",
+   "state": "NV"
+  },
+  {
+   "gaugeIDs": [
+    "10265150"
+   ],
+   "id": "hot-creek-ca",
+   "links": [
+    {
+     "shop": "Sierra Drifters",
+     "url": "https://sierradrifters.com/eastern-sierra-fishing-reports/"
+    }
+   ],
+   "reports": [],
+   "river": "Hot Creek",
+   "state": "CA"
+  },
+  {
+   "gaugeIDs": [
+    "14092500"
+   ],
+   "id": "deschutes-river-or",
+   "links": [
+    {
+     "shop": "Oregon Fish & Wildlife recreation report",
+     "url": "https://myodfw.com/recreation-report/fishing-report/central-zone"
+    },
+    {
+     "shop": "Deschutes Angler",
+     "url": "https://deschutesangler.com/blogs/fishing-report"
+    },
+    {
+     "shop": "Fly and Field Outfitters",
+     "url": "https://www.flyandfield.com/blogs/fishing-reports/tagged/lower-deschutes-reports"
+    },
+    {
+     "shop": "Confluence Fly Shop",
+     "url": "https://confluenceflyshop.com/fishing-report/lower-deschutes-river/"
+    }
+   ],
+   "reports": [
+    {
+     "condition": "good",
+     "date": "2026-12-19T16:00:00Z",
+     "flies": [
+      "Nymphs",
+      "Jig streamers"
+     ],
+     "flowCfs": 3990.0,
+     "flowGauge": "14092500",
+     "hatches": [],
+     "sourceID": "fly-fishers-place",
+     "summary": "Trout fishing stays steady on nymphs and jig streamers, walking in or floating. The tribal side is closed, and steelhead are off limits.",
+     "url": "https://flyfishersplace.com/2026/12/19/its-been-a-while-fishing-report-12-19-26/"
+    }
+   ],
+   "river": "Deschutes River",
+   "state": "OR"
+  },
+  {
+   "gaugeIDs": [
+    "14091500"
+   ],
+   "id": "metolius-river-or",
+   "links": [],
+   "reports": [
+    {
+     "condition": "good",
+     "date": "2026-12-19T16:00:00Z",
+     "flies": [
+      "Jig minnows",
+      "Swung streamers"
+     ],
+     "flowCfs": 1310.0,
+     "flowGauge": "14091500",
+     "hatches": [
+      "Yellow Sallies"
+     ],
+     "sourceID": "fly-fishers-place",
+     "summary": "Fishing fairly well for December. Bull trout on streamers are hit or miss; jig minnows fished tight or under an indicator are working.",
+     "url": "https://flyfishersplace.com/2026/12/19/its-been-a-while-fishing-report-12-19-26/"
+    }
+   ],
+   "river": "Metolius River",
+   "state": "OR"
+  },
+  {
+   "gaugeIDs": [
+    "14162500"
+   ],
+   "id": "mckenzie-river-or",
+   "links": [],
+   "reports": [],
+   "river": "McKenzie River",
+   "state": "OR"
+  },
+  {
+   "gaugeIDs": [
+    "14372300"
+   ],
+   "id": "rogue-river-or",
+   "links": [
+    {
+     "shop": "Ashland Fly Shop",
+     "url": "https://www.ashlandflyshop.com/pages/reports-conditions"
+    }
+   ],
+   "reports": [
+    {
+     "condition": "fair",
+     "date": "2026-12-15T16:00:00Z",
+     "flies": [],
+     "flowCfs": 2070.0,
+     "flowGauge": "14372300",
+     "hatches": [],
+     "sourceID": "odfw",
+     "summary": "Low and clear from the upper river down to Grants Pass. Rain should move coho and steelhead; work the heads and tails of pools.",
+     "url": "https://myodfw.com/recreation-report/fishing-report/southwest-zone"
+    }
+   ],
+   "river": "Rogue River",
+   "state": "OR"
+  },
+  {
+   "gaugeIDs": [
+    "12484500"
+   ],
+   "id": "yakima-river-wa",
+   "links": [
+    {
+     "shop": "Orvis report",
+     "url": "https://fishingreports.orvis.com/west/washington/yakima-river"
+    }
+   ],
+   "reports": [],
+   "river": "Yakima River",
+   "state": "WA"
+  },
+  {
+   "gaugeIDs": [
+    "12041200"
+   ],
+   "id": "hoh-river-wa",
+   "links": [
+    {
+     "shop": "Orvis report",
+     "url": "https://fishingreports.orvis.com/west/washington/hoh"
+    }
+   ],
+   "reports": [],
+   "river": "Hoh River",
+   "state": "WA"
+  },
+  {
+   "gaugeIDs": [
+    "15258000"
+   ],
+   "id": "kenai-river-ak",
+   "links": [
+    {
+     "shop": "Kenai Cache Outfitters",
+     "url": "https://kenaicache.com/fishing-report/"
+    }
+   ],
+   "reports": [],
+   "river": "Kenai River",
+   "state": "AK"
+  },
+  {
+   "gaugeIDs": [
+    "04136500"
+   ],
+   "id": "au-sable-river-mi",
+   "links": [
+    {
+     "shop": "Old Au Sable Fly Shop",
+     "url": "https://www.oldausable.com/au-sable-river-reports"
+    },
+    {
+     "shop": "Orvis report",
+     "url": "https://fishingreports.orvis.com/midwest/michigan/au-sable-river"
+    }
+   ],
+   "reports": [],
+   "river": "Au Sable River",
+   "state": "MI"
+  },
+  {
+   "gaugeIDs": [
+    "05385000"
+   ],
+   "id": "root-river-mn",
+   "links": [
+    {
+     "shop": "Root River Rod Co.",
+     "url": "https://www.rootriverrodco.com/blogs/fishing-report"
+    }
+   ],
+   "reports": [],
+   "river": "Root River",
+   "state": "MN"
+  },
+  {
+   "gaugeIDs": [
+    "07057370"
+   ],
+   "id": "white-river-ar",
+   "links": [],
+   "reports": [
+    {
+     "condition": "fair",
+     "date": "2026-12-18T16:00:00Z",
+     "flies": [
+      "Jigs",
+      "Stick baits"
+     ],
+     "flowCfs": 3160.0,
+     "flowGauge": "07057370",
+     "hatches": [],
+     "sourceID": "agfc",
+     "summary": "Quiet river with little traffic. Releases swing from 700 to over 12,000 cfs in a day, so stay alert. Browns are spawning and choosy.",
+     "url": "https://www.agfc.com/news/arkansas-wildlife-weekly-fishing-report-322/"
+    }
+   ],
+   "river": "White River",
+   "state": "AR"
+  },
+  {
+   "gaugeIDs": [
+    "07055660"
+   ],
+   "id": "buffalo-river-ar",
+   "links": [],
+   "reports": [],
+   "river": "Buffalo River",
+   "state": "AR",
+   "warmwater": true
+  },
+  {
+   "gaugeIDs": [
+    "07069305"
+   ],
+   "id": "spring-river-ar",
+   "links": [],
+   "reports": [
+    {
+     "condition": "good",
+     "date": "2026-12-04T16:00:00Z",
+     "flies": [
+      "Dry droppers",
+      "Soft hackles",
+      "Eggs",
+      "Worms"
+     ],
+     "flowCfs": 378.0,
+     "flowGauge": "07069305",
+     "hatches": [
+      "Mayflies",
+      "Caddis"
+     ],
+     "sourceID": "agfc",
+     "summary": "Very low and clear after a long dry spell. Mayflies and caddis on sunny days, good sight fishing, and plenty of willing rainbows.",
+     "url": "https://www.agfc.com/news/arkansas-wildlife-weekly-fishing-report-322/"
+    }
+   ],
+   "river": "Spring River",
+   "state": "AR"
+  },
+  {
+   "gaugeIDs": [
+    "07196500"
+   ],
+   "id": "illinois-river-ok",
+   "links": [],
+   "reports": [
+    {
+     "condition": "good",
+     "date": "2026-12-25T16:00:00Z",
+     "flies": [
+      "Midges",
+      "Nymphs",
+      "Caddis"
+     ],
+     "flowCfs": 467.0,
+     "flowGauge": "07196500",
+     "hatches": [],
+     "shopWord": "Good",
+     "sourceID": "odwc",
+     "summary": "Rainbow trout are biting below the dam on midges, nymphs and caddis. Clear water at 52 degrees and a normal, steady level.",
+     "url": "https://www.wildlifedepartment.com/fishing/fishingreport"
+    }
+   ],
+   "river": "Illinois River",
+   "state": "OK"
+  },
+  {
+   "gaugeIDs": [
+    "07332390"
+   ],
+   "id": "blue-river-ok",
+   "links": [],
+   "reports": [],
+   "river": "Blue River",
+   "state": "OK"
+  },
+  {
+   "gaugeIDs": [
+    "08167800"
+   ],
+   "id": "guadalupe-river-tx",
+   "links": [
+    {
+     "shop": "Orvis report",
+     "url": "https://fishingreports.orvis.com/southwest/texas/guadalupe-river"
+    }
+   ],
+   "reports": [],
+   "river": "Guadalupe River",
+   "state": "TX"
+  },
+  {
+   "gaugeIDs": [
+    "03497300"
+   ],
+   "id": "little-river-tn",
+   "links": [
+    {
+     "shop": "Fly Fishing the Smokies",
+     "url": "https://flyfishingthesmokies.net/great-smoky-mountains-fly-fishing-report/"
+    }
+   ],
+   "reports": [
+    {
+     "condition": "slow",
+     "date": "2026-12-27T16:00:00Z",
+     "flies": [
+      "Egg patterns",
+      "Mop flies",
+      "Squirmy worms",
+      "Nymphs"
+     ],
+     "flowCfs": 164.0,
+     "hatches": [],
+     "sourceID": "little-river-outfitters",
+     "summary": "164 cfs and 38.8 degrees. Cold water means sluggish trout; stocked streams may fish better. Eggs, mops, worms or nymphs.",
+     "url": "https://littleriveroutfitters.com/pages/fishing/report.htm"
+    }
+   ],
+   "river": "Little River",
+   "state": "TN"
+  },
+  {
+   "gaugeIDs": [
+    "03486000"
+   ],
+   "id": "watauga-river-tn",
+   "links": [
+    {
+     "shop": "South Holston River Fly Shop",
+     "url": "https://southholstonriverflyshop.com/reports/"
+    }
+   ],
+   "reports": [],
+   "river": "Watauga River",
+   "state": "TN"
+  },
+  {
+   "gaugeIDs": [
+    "03441000"
+   ],
+   "id": "davidson-river-nc",
+   "links": [
+    {
+     "shop": "Orvis report",
+     "url": "https://fishingreports.orvis.com/southeast/north-carolina/davidson-river"
+    },
+    {
+     "shop": "Headwaters Outfitters",
+     "url": "https://headwatersoutfitters.com/river-reports/"
+    }
+   ],
+   "reports": [],
+   "river": "Davidson River",
+   "state": "NC"
+  },
+  {
+   "gaugeIDs": [
+    "02334430"
+   ],
+   "id": "chattahoochee-river-ga",
+   "links": [
+    {
+     "shop": "Orvis report",
+     "url": "https://fishingreports.orvis.com/southeast/georgia/chattahoochee-river"
+    }
+   ],
+   "reports": [],
+   "river": "Chattahoochee River",
+   "state": "GA"
+  },
+  {
+   "gaugeIDs": [
+    "03558000"
+   ],
+   "id": "toccoa-river-ga",
+   "links": [
+    {
+     "shop": "Orvis report",
+     "url": "https://fishingreports.orvis.com/southeast/georgia/toccoa-river"
+    },
+    {
+     "shop": "Cohutta Fishing Company",
+     "url": "https://cohuttafishingco.com/category/fishing-report/"
+    }
+   ],
+   "reports": [
+    {
+     "condition": "good",
+     "date": "2026-12-18T16:00:00Z",
+     "flies": [
+      "Rubberlegs",
+      "Eggs",
+      "Pheasant Tail",
+      "Parachute Adams"
+     ],
+     "flowCfs": 387.0,
+     "flowGauge": "03558000",
+     "hatches": [],
+     "sourceID": "georgia-wrd",
+     "summary": "The delayed harvest water is fishing as it should and the lower river is strong most days. Nymphs, eggs and streamers; watch for redds.",
+     "url": "https://georgiawildlife.blog/2026/12/18/georgia-fishing-report-december-18-2026/"
+    }
+   ],
+   "river": "Toccoa River",
+   "state": "GA"
+  },
+  {
+   "gaugeIDs": [
+    "02176930"
+   ],
+   "id": "chattooga-river-ga",
+   "links": [],
+   "reports": [],
+   "river": "Chattooga River",
+   "state": "GA"
+  },
+  {
+   "gaugeIDs": [
+    "02344872"
+   ],
+   "id": "flint-river-ga",
+   "links": [],
+   "reports": [],
+   "river": "Flint River",
+   "state": "GA",
+   "warmwater": true
+  },
+  {
+   "gaugeIDs": [
+    "01186000"
+   ],
+   "id": "west-branch-farmington-river-ct",
+   "links": [
+    {
+     "shop": "Orvis report",
+     "url": "https://fishingreports.orvis.com/northeast/connecticut/farmington-river"
+    }
+   ],
+   "reports": [
+    {
+     "condition": "fair",
+     "date": "2026-12-24T16:00:00Z",
+     "flies": [
+      "Streamers",
+      "Mops",
+      "Eggs"
+     ],
+     "flowCfs": 569.0,
+     "flowGauge": "01186000",
+     "hatches": [],
+     "sourceID": "upcountry",
+     "summary": "Rain is pushing the river up. Riverton, above the Still River, should stay fishable; fish soft water by the banks with bigger, brighter flies.",
+     "url": "https://farmingtonriver.com/farmington-river-report/"
+    }
+   ],
+   "river": "West Branch Farmington River",
+   "state": "CT"
+  },
+  {
+   "gaugeIDs": [
+    "01199000"
+   ],
+   "id": "housatonic-river-ct",
+   "links": [
+    {
+     "shop": "Orvis report",
+     "url": "https://fishingreports.orvis.com/northeast/connecticut/housatonic-river"
+    }
+   ],
+   "reports": [
+    {
+     "condition": "slow",
+     "date": "2026-12-20T16:00:00Z",
+     "flies": [],
+     "flowCfs": 1170.0,
+     "flowGauge": "01199000",
+     "hatches": [],
+     "sourceID": "housatonic-river-outfitters",
+     "summary": "High at 1,200 cfs and set to rise with more rain. Fishing has slowed in the bigger water.",
+     "url": "https://www.dryflies.com/river-report"
+    }
+   ],
+   "river": "Housatonic River",
+   "state": "CT"
+  },
+  {
+   "gaugeIDs": [
+    "01168500"
+   ],
+   "id": "deerfield-river-ma",
+   "links": [
+    {
+     "shop": "Orvis report",
+     "url": "https://fishingreports.orvis.com/northeast/massachusetts/deerfield-river"
+    },
+    {
+     "shop": "Deerfield Fly Shop",
+     "url": "https://deerfieldflyshop.com/river-reports/"
+    }
+   ],
+   "reports": [],
+   "river": "Deerfield River",
+   "state": "MA"
+  },
+  {
+   "gaugeIDs": [
+    "01175500"
+   ],
+   "id": "swift-river-ma",
+   "links": [
+    {
+     "shop": "Orvis report",
+     "url": "https://fishingreports.orvis.com/northeast/massachusetts/swift-river"
+    }
+   ],
+   "reports": [],
+   "river": "Swift River",
+   "state": "MA"
+  },
+  {
+   "gaugeIDs": [
+    "04292000"
+   ],
+   "id": "lamoille-river-vt",
+   "links": [],
+   "reports": [],
+   "river": "Lamoille River",
+   "state": "VT"
   }
  ],
  "version": 1
