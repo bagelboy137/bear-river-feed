@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-29T21:44:28Z",
+ "generatedAt": "2026-12-30T12:44:53Z",
  "sources": [
   {
    "id": "slate-run",
-   "lastChecked": "2026-12-29T21:44:28Z",
+   "lastChecked": "2026-12-30T12:44:53Z",
    "shop": "Slate Run Tackle",
    "status": "ok",
    "town": "Slate Run, PA",
@@ -11,7 +11,7 @@
   },
   {
    "id": "sky-blue",
-   "lastChecked": "2026-12-29T21:44:28Z",
+   "lastChecked": "2026-12-30T12:44:53Z",
    "shop": "Sky Blue Outfitters",
    "status": "ok",
    "town": "Pennsylvania",
@@ -19,7 +19,7 @@
   },
   {
    "id": "mike-heck",
-   "lastChecked": "2026-12-29T21:44:28Z",
+   "lastChecked": "2026-12-30T12:44:53Z",
    "shop": "Mike Heck's Trout Guides",
    "status": "ok",
    "town": "Chambersburg, PA",
@@ -27,7 +27,7 @@
   },
   {
    "id": "homewaters",
-   "lastChecked": "2026-12-29T21:44:28Z",
+   "lastChecked": "2026-12-30T12:44:53Z",
    "shop": "HomeWaters Club",
    "status": "ok",
    "town": "Spruce Creek, PA",
@@ -35,7 +35,7 @@
   },
   {
    "id": "feathered-hook",
-   "lastChecked": "2026-12-29T21:44:28Z",
+   "lastChecked": "2026-12-30T12:44:53Z",
    "shop": "The Feathered Hook",
    "status": "ok",
    "town": "Coburn, PA",
@@ -43,7 +43,7 @@
   },
   {
    "id": "delaware-river-club",
-   "lastChecked": "2026-12-29T21:44:28Z",
+   "lastChecked": "2026-12-30T12:44:53Z",
    "shop": "The Delaware River Club",
    "status": "ok",
    "town": "Starlight, PA",
@@ -51,7 +51,7 @@
   },
   {
    "id": "west-branch-angler",
-   "lastChecked": "2026-12-29T21:44:28Z",
+   "lastChecked": "2026-12-30T12:44:53Z",
    "shop": "West Branch Angler",
    "status": "ok",
    "town": "Hancock, NY",
@@ -59,7 +59,7 @@
   },
   {
    "id": "beaverkill-angler",
-   "lastChecked": "2026-12-29T21:44:28Z",
+   "lastChecked": "2026-12-30T12:44:53Z",
    "shop": "Beaverkill Angler",
    "status": "ok",
    "town": "Roscoe, NY",
@@ -67,7 +67,7 @@
   },
   {
    "id": "trout-town",
-   "lastChecked": "2026-12-29T21:44:28Z",
+   "lastChecked": "2026-12-30T12:44:53Z",
    "shop": "Trout Town Flies",
    "status": "error",
    "town": "Roscoe, NY",
@@ -75,7 +75,7 @@
   },
   {
    "id": "beaverkill-books",
-   "lastChecked": "2026-12-29T21:44:28Z",
+   "lastChecked": "2026-12-30T12:44:53Z",
    "shop": "The Beaverkill (weekly report)",
    "status": "ok",
    "town": "Catskills, NY",
@@ -83,7 +83,7 @@
   },
   {
    "id": "yankee-angler",
-   "lastChecked": "2026-12-29T21:44:28Z",
+   "lastChecked": "2026-12-30T12:44:53Z",
    "shop": "Yankee Angler",
    "status": "ok",
    "town": "Pulaski, NY",
@@ -91,7 +91,7 @@
   },
   {
    "id": "douglaston",
-   "lastChecked": "2026-12-29T21:44:28Z",
+   "lastChecked": "2026-12-30T12:44:53Z",
    "shop": "Douglaston Salmon Run",
    "status": "ok",
    "town": "Pulaski, NY · private fee water",
@@ -99,7 +99,7 @@
   },
   {
    "id": "hungry-trout",
-   "lastChecked": "2026-12-29T21:44:28Z",
+   "lastChecked": "2026-12-30T12:44:53Z",
    "shop": "The Hungry Trout",
    "status": "ok",
    "town": "Wilmington, NY",
@@ -107,7 +107,7 @@
   },
   {
    "id": "backwater-angler",
-   "lastChecked": "2026-12-29T21:44:28Z",
+   "lastChecked": "2026-12-30T12:44:53Z",
    "shop": "Backwater Angler",
    "status": "ok",
    "town": "Monkton, MD",
@@ -115,7 +115,7 @@
   },
   {
    "id": "savage-river-outfitters",
-   "lastChecked": "2026-12-29T21:44:28Z",
+   "lastChecked": "2026-12-30T12:44:53Z",
    "shop": "Savage River Outfitters",
    "status": "ok",
    "town": "Garrett County, MD",
@@ -123,7 +123,7 @@
   },
   {
    "id": "headhunters",
-   "lastChecked": "2026-12-29T21:44:28Z",
+   "lastChecked": "2026-12-30T12:44:53Z",
    "shop": "Headhunters Fly Shop",
    "status": "ok",
    "town": "Craig, MT",
@@ -131,7 +131,7 @@
   },
   {
    "id": "montana-angler",
-   "lastChecked": "2026-12-29T21:44:28Z",
+   "lastChecked": "2026-12-30T12:44:53Z",
    "shop": "Montana Angler",
    "status": "ok",
    "town": "Bozeman, MT",
@@ -139,7 +139,7 @@
   },
   {
    "id": "snake-river-angler",
-   "lastChecked": "2026-12-29T21:44:28Z",
+   "lastChecked": "2026-12-30T12:44:53Z",
    "shop": "Snake River Angler",
    "status": "ok",
    "town": "Jackson, WY",
@@ -147,7 +147,7 @@
   },
   {
    "id": "worldcast",
-   "lastChecked": "2026-12-29T21:44:28Z",
+   "lastChecked": "2026-12-30T12:44:53Z",
    "shop": "WorldCast Anglers",
    "status": "ok",
    "town": "Jackson, WY and Victor, ID",
@@ -155,7 +155,7 @@
   },
   {
    "id": "silver-creek-outfitters",
-   "lastChecked": "2026-12-29T21:44:28Z",
+   "lastChecked": "2026-12-30T12:44:53Z",
    "shop": "Silver Creek Outfitters",
    "status": "ok",
    "town": "Ketchum, ID",
@@ -163,7 +163,7 @@
   },
   {
    "id": "picabo-angler",
-   "lastChecked": "2026-12-29T21:44:28Z",
+   "lastChecked": "2026-12-30T12:44:53Z",
    "shop": "Picabo Angler",
    "status": "ok",
    "town": "Picabo, ID",
@@ -171,7 +171,7 @@
   },
   {
    "id": "taylor-creek",
-   "lastChecked": "2026-12-29T21:44:28Z",
+   "lastChecked": "2026-12-30T12:44:53Z",
    "shop": "Taylor Creek Fly Shops",
    "status": "ok",
    "town": "Basalt, CO",
@@ -179,7 +179,7 @@
   },
   {
    "id": "arkanglers",
-   "lastChecked": "2026-12-29T21:44:28Z",
+   "lastChecked": "2026-12-30T12:44:53Z",
    "shop": "ArkAnglers",
    "status": "ok",
    "town": "Salida and Buena Vista, CO",
@@ -187,7 +187,7 @@
   },
   {
    "id": "vail-valley-anglers",
-   "lastChecked": "2026-12-29T21:44:28Z",
+   "lastChecked": "2026-12-30T12:44:53Z",
    "shop": "Vail Valley Anglers",
    "status": "ok",
    "town": "Edwards, CO",
@@ -195,7 +195,7 @@
   },
   {
    "id": "trout-creek-flies",
-   "lastChecked": "2026-12-29T21:44:28Z",
+   "lastChecked": "2026-12-30T12:44:53Z",
    "shop": "Trout Creek Flies",
    "status": "ok",
    "town": "Dutch John, UT",
@@ -203,7 +203,7 @@
   },
   {
    "id": "fisheads",
-   "lastChecked": "2026-12-29T21:44:28Z",
+   "lastChecked": "2026-12-30T12:44:53Z",
    "shop": "Fisheads San Juan River Lodge",
    "status": "ok",
    "town": "Navajo Dam, NM",
@@ -211,7 +211,7 @@
   },
   {
    "id": "the-fly-shop",
-   "lastChecked": "2026-12-29T21:44:28Z",
+   "lastChecked": "2026-12-30T12:44:53Z",
    "shop": "The Fly Shop",
    "status": "ok",
    "town": "Redding, CA",
@@ -219,7 +219,7 @@
   },
   {
    "id": "reno-fly-shop",
-   "lastChecked": "2026-12-29T21:44:28Z",
+   "lastChecked": "2026-12-30T12:44:53Z",
    "shop": "Reno Fly Shop",
    "status": "ok",
    "town": "Reno, NV",
@@ -227,7 +227,7 @@
   },
   {
    "id": "fly-fishers-place",
-   "lastChecked": "2026-12-29T21:44:28Z",
+   "lastChecked": "2026-12-30T12:44:53Z",
    "shop": "The Fly Fisher's Place",
    "status": "ok",
    "town": "Sisters, OR",
@@ -235,7 +235,7 @@
   },
   {
    "id": "caddis-fly",
-   "lastChecked": "2026-12-29T21:44:28Z",
+   "lastChecked": "2026-12-30T12:44:53Z",
    "shop": "The Caddis Fly Angling Shop",
    "status": "ok",
    "town": "Eugene, OR",
@@ -243,7 +243,7 @@
   },
   {
    "id": "odfw",
-   "lastChecked": "2026-12-29T21:44:28Z",
+   "lastChecked": "2026-12-30T12:44:53Z",
    "shop": "Oregon Department of Fish & Wildlife",
    "status": "ok",
    "town": "Weekly recreation report",
@@ -251,7 +251,7 @@
   },
   {
    "id": "agfc",
-   "lastChecked": "2026-12-29T21:44:28Z",
+   "lastChecked": "2026-12-30T12:44:53Z",
    "shop": "Arkansas Game & Fish Commission",
    "status": "ok",
    "town": "Weekly fishing report",
@@ -259,7 +259,7 @@
   },
   {
    "id": "odwc",
-   "lastChecked": "2026-12-29T21:44:28Z",
+   "lastChecked": "2026-12-30T12:44:53Z",
    "shop": "Oklahoma Department of Wildlife Conservation",
    "status": "ok",
    "town": "Weekly fishing report",
@@ -267,7 +267,7 @@
   },
   {
    "id": "reel-fly",
-   "lastChecked": "2026-12-29T21:44:28Z",
+   "lastChecked": "2026-12-30T12:44:53Z",
    "shop": "Reel Fly Fishing Adventures",
    "status": "ok",
    "town": "New Braunfels, TX",
@@ -275,7 +275,7 @@
   },
   {
    "id": "little-river-outfitters",
-   "lastChecked": "2026-12-29T21:44:28Z",
+   "lastChecked": "2026-12-30T12:44:53Z",
    "shop": "Little River Outfitters",
    "status": "ok",
    "town": "Townsend, TN",
@@ -283,7 +283,7 @@
   },
   {
    "id": "georgia-wrd",
-   "lastChecked": "2026-12-29T21:44:28Z",
+   "lastChecked": "2026-12-30T12:44:53Z",
    "shop": "Georgia Wildlife Resources Division",
    "status": "ok",
    "town": "Weekly fishing report",
@@ -291,7 +291,7 @@
   },
   {
    "id": "upcountry",
-   "lastChecked": "2026-12-29T21:44:28Z",
+   "lastChecked": "2026-12-30T12:44:53Z",
    "shop": "UpCountry Sportfishing",
    "status": "ok",
    "town": "New Hartford, CT",
@@ -299,7 +299,7 @@
   },
   {
    "id": "housatonic-river-outfitters",
-   "lastChecked": "2026-12-29T21:44:28Z",
+   "lastChecked": "2026-12-30T12:44:53Z",
    "shop": "Housatonic River Outfitters",
    "status": "ok",
    "town": "Cornwall Bridge, CT",
@@ -307,7 +307,7 @@
   },
   {
    "id": "fly-rod-shop",
-   "lastChecked": "2026-12-29T21:44:28Z",
+   "lastChecked": "2026-12-30T12:44:53Z",
    "shop": "The Fly Rod Shop",
    "status": "ok",
    "town": "Stowe, VT",
@@ -315,7 +315,7 @@
   },
   {
    "id": "gates-lodge",
-   "lastChecked": "2026-12-29T21:44:28Z",
+   "lastChecked": "2026-12-30T12:44:53Z",
    "shop": "Gates Au Sable Lodge",
    "status": "ok",
    "town": "Grayling, MI",
@@ -1030,6 +1030,7 @@
      "date": "2026-12-29T21:02:41Z",
      "flies": [],
      "flowCfs": 1380.0,
+     "flowGauge": "04250200",
      "hatches": [],
      "shopWord": "Slow",
      "sourceID": "douglaston",
@@ -1664,22 +1665,19 @@
    "links": [],
    "reports": [
     {
-     "condition": "fairToGood",
-     "date": "2026-12-12T16:00:00Z",
+     "condition": "fair",
+     "date": "2026-12-29T16:00:00Z",
      "flies": [
-      "Rubberlegs",
-      "Small mayfly nymphs"
+      "BP Weiss Nymph",
+      "Olive Hot Spot",
+      "Pat's Rubberlegs"
      ],
-     "flowCfs": 3130.0,
+     "flowCfs": 3540.0,
      "flowGauge": "11370500",
-     "hatches": [
-      "Blue Winged Olives",
-      "PMDs",
-      "Caddis"
-     ],
-     "shopWord": "Fair to Good",
+     "hatches": [],
+     "shopWord": "Fair",
      "sourceID": "the-fly-shop",
-     "summary": "Low and clear near 3,170 cfs, good for wading. Olive and pale morning dun hatches, and rising fish on the flats late in the day.",
+     "summary": "Starting to color up, with a wet, windy stretch forecast. Upper sections still give up fish on small olive nymphs below a stonefly anchor.",
      "url": "https://www.theflyshop.com/streamreport.html"
     }
    ],
@@ -1695,19 +1693,19 @@
    "reports": [
     {
      "condition": "fair",
-     "date": "2026-12-12T16:00:00Z",
+     "date": "2026-12-29T16:00:00Z",
      "flies": [
+      "Pat's Rubberlegs",
       "Golden Stone",
-      "Rubberlegs",
-      "Pheasant Tail",
-      "Frenchie"
+      "CDC Pheasant Tail",
+      "Olive Hot Spot"
      ],
-     "flowCfs": 389.0,
+     "flowCfs": 785.0,
      "flowGauge": "11525854",
      "hatches": [],
      "shopWord": "Fair",
      "sourceID": "the-fly-shop",
-     "summary": "Low and clear at about 300 cfs. Tough going with fish spread from Lewiston down; rain would bring fresh ones in.",
+     "summary": "Lewiston to Indian Creek is fairly clear and giving up adult steelhead; downstream is dirty from the storm. More fish should arrive once it passes.",
      "url": "https://www.theflyshop.com/streamreport.html"
     }
    ],
@@ -2097,17 +2095,14 @@
    "reports": [
     {
      "condition": "slow",
-     "date": "2026-12-29T16:00:00Z",
+     "date": "2026-12-30T16:00:00Z",
      "flies": [
-      "Weighted nymphs",
-      "Mop flies",
-      "Egg patterns",
-      "Squirmy worms"
+      "Nymphs"
      ],
-     "flowCfs": 153.0,
+     "flowCfs": 139.0,
      "hatches": [],
      "sourceID": "little-river-outfitters",
-     "summary": "153 cfs, about half the seasonal median, 41.5 degrees. Park water slow; try weighted nymphs. Stocked rivers below the mountains or tailwaters are better bets.",
+     "summary": "139 cfs, about half of normal, near 40 degrees. Wild trout slow, stocked fish less so. Start late and drift deep nymphs under an indicator.",
      "url": "https://littleriveroutfitters.com/pages/fishing/report.htm"
     }
    ],
